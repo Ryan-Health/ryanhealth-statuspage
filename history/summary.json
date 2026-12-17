@@ -22,14 +22,14 @@
     "url": "https://nywrchapp.ecwcloud.com/mobiledoc/jsp/webemr/login/newLogin.jsp",
     "icon": "https://icons.duckduckgo.com/ip3/nywrchapp.ecwcloud.com.ico",
     "slug": "web-emr",
-    "status": "down",
-    "uptime": "98.83%",
-    "uptimeDay": "93.21%",
-    "uptimeWeek": "97.18%",
-    "uptimeMonth": "98.83%",
-    "uptimeYear": "98.83%",
+    "status": "up",
+    "uptime": "98.78%",
+    "uptimeDay": "92.12%",
+    "uptimeWeek": "97.03%",
+    "uptimeMonth": "98.78%",
+    "uptimeYear": "98.78%",
     "time": 168,
-    "timeDay": 174,
+    "timeDay": 173,
     "timeWeek": 167,
     "timeMonth": 168,
     "timeYear": 168,
@@ -47,7 +47,7 @@
       "2026-12-14": 8,
       "2026-12-15": 14,
       "2026-12-16": 61,
-      "2026-12-17": 50
+      "2026-12-17": 66
     }
   }
 ]
