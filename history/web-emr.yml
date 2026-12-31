@@ -1,7 +1,7 @@
 url: https://nywrchapp.ecwcloud.com/mobiledoc/jsp/webemr/login/newLogin.jsp
-status: up
-code: 200
-responseTime: 64
-lastUpdated: 2026-12-31T10:52:49.994Z
+status: down
+code: 400
+responseTime: 111
+lastUpdated: 2026-12-31T17:01:47.030Z
 startTime: 2026-11-24T21:26:59.769Z
 generator: Upptime <https://github.com/upptime/upptime>
